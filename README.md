@@ -3,7 +3,7 @@
 Android developer. Learning mobile application security.
 
 I build Android apps in Kotlin. I'm working through applying the
-OWASP Mobile Top 10 to real code — documenting the vulnerabilities,
+OWASP Mobile Top 10 to real code, documenting the vulnerabilities,
 the tools, and the fixes.
 
 ---
