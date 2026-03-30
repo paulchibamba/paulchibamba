@@ -19,7 +19,3 @@ the tools, and the fixes.
 ## Writing
 
 Long-form posts at [paulchibamba.com](https://paulchibamba.com)
-
----
-
-**paulchibamba.com** · Lusaka, Zambia
